@@ -1,0 +1,16 @@
+{
+  "name": "my-site",
+  "version": "1.0.0",
+  "description": "Заготовка сайта: главная, 5 статей, краткая информация и «О проекте»",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

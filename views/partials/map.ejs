@@ -1,0 +1,33 @@
+<section class="map-section" id="stories" data-reveal>
+  <div class="container">
+    <div class="map-head">
+      <p class="eyebrow">Історії на карті</p>
+      <h2 class="section-title">На карті — їхні домівки</h2>
+      <p class="section-lead">Натисніть на точку, щоб дізнатися більше та перейти до історії.</p>
+    </div>
+  </div>
+
+  <div class="map-shell">
+    <div id="map-wrapper" class="map-card" role="group" aria-label="Інтерактивна карта України">
+      <svg id="ukraine-svg" viewBox="0 0 613 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Карта областей України">
+        <g id="regions-layer">
+          <%- include('map-regions') %>
+        </g>
+        <g id="markers-layer"></g>
+      </svg>
+
+      <div id="tooltip" class="map-tip" role="tooltip"></div>
+
+      <div id="popup" class="map-popup" role="dialog" aria-label="Інформація про людину" hidden>
+        <button type="button" class="map-popup-close" aria-label="Закрити">×</button>
+        <div class="map-popup-head">
+          <div class="map-popup-avatar"></div>
+          <h2 class="map-popup-title"><span class="map-popup-name"></span> <span class="map-popup-age"></span></h2>
+        </div>
+        <p class="map-popup-intro"></p>
+        <a class="map-popup-link" href="#" hidden>Читати повну історію</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="/js/map.js"></script>

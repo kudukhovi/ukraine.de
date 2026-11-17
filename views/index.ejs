@@ -1,0 +1,70 @@
+<%- include('partials/header') %>
+
+<section class="hero" aria-label="Головна">
+  <div class="hero-media" aria-hidden="true">
+    <img src="/images/hero.svg" alt="" decoding="async">
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Українці.DE</p>
+    <h1 class="hero-title">Голос українців<br>у Німеччині</h1>
+    <p class="hero-sub">Історії людей, які були змушені залишити Україну та почати нове життя в Німеччині.</p>
+    <a class="btn-hero" href="#stories">Побачити історії</a>
+  </div>
+</section>
+
+<section class="story" id="story" data-reveal>
+  <div class="container narrow">
+    <h2 class="story-title">За кожною історією — людина</h2>
+    <p class="story-lead">Війна змусила мільйони українців залишити свої домівки. Німеччина стала новим місцем життя для них.</p>
+    <p class="story-lead">Особисті історії, рішення, втрати, труднощі та нові початки.</p>
+  </div>
+</section>
+
+<section class="project" data-reveal>
+  <div class="container narrow">
+    <p>Цей проєкт створений, щоб розповісти про досвід українців, які через війну були змушені залишити свої домівки та будувати життя в Німеччині. Через особисті історії ми прагнемо показати, з якими труднощами стикаються люди після переїзду, як змінюється їхнє відчуття дому та що допомагає їм адаптуватися до нового середовища.</p>
+    <p>Ми хочемо не лише розповісти про виклики вимушеної міграції, а й дати можливість українцям за кордоном упізнати себе в чужих історіях, відчути підтримку та зрозуміти, що їхній досвід важливий. Адже за кожною історією переїзду стоїть окрема людина, її переживання, вибір і шлях до нового життя.</p>
+  </div>
+</section>
+
+<section class="pullquote" data-reveal>
+  <div class="container narrow">
+    <div class="pullquote-inner">
+      <p>За кожною цифрою — людська історія. Вимушена міграція змінила життя мільйонів українців, які були змушені залишити свої домівки та шукати безпеки в інших країнах.</p>
+    </div>
+  </div>
+</section>
+
+<section class="stats" id="stats" data-reveal>
+  <div class="container">
+    <div class="stats-head">
+      <p class="eyebrow">Динаміка</p>
+      <h2 class="section-title">Українці під тимчасовим захистом у Німеччині, 2022–2026</h2>
+      <p class="section-lead">Кількість осіб на відповідну дату</p>
+    </div>
+
+    <div class="chart-scroll">
+      <div class="chart" role="img" aria-label="Стовпчикова діаграма кількості українців під тимчасовим захистом у Німеччині: 2022 — 936 375 осіб, 2023 — 1 251 245, 2024 — 1 161 450, 2025 — 1 250 620, травень 2026 — 1 283 270.">
+        <% stats.forEach(function (item, i) { %>
+          <div class="chart-col" style="--i: <%= i %>">
+            <span class="chart-value" data-value="<%= item.value %>"><%= item.display %></span>
+            <div class="chart-track">
+              <div class="chart-bar" style="--h: <%= item.pct %>%"></div>
+            </div>
+            <span class="chart-year"><%= item.label %></span>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+
+    <div class="stats-notes">
+      <p>За даними Eurostat, кількість біженців з України під тимчасовим захистом у Німеччині зросла з 936 тис. у 2022 році до понад 1,28 млн станом на травень 2026 року.</p>
+      <p>Німеччина залишається лідером серед країн ЄС за кількістю прийнятих українців під тимчасовим захистом.</p>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/map') %>
+<%- include('partials/footer') %>

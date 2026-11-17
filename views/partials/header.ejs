@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> — Українці.DE</title>
+  <meta name="description" content="Історії українців, які були змушені залишити Україну та почати нове життя в Німеччині.">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+
+  <%- include('sidebar') %>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <button class="nav-fab" id="navFab" type="button" aria-label="Відкрити меню" aria-controls="sidebar" aria-expanded="false">
+    <span class="nav-fab-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+
+  <div class="page">
+    <main id="main">
