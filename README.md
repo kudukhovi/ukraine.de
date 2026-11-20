@@ -47,7 +47,7 @@ site/
 │       ├── favicon.svg
 │       ├── people/            # Фото людей на карті
 │       ├── about/             # Фото для сторінки «Про проєкт»
-│       └── stories/           # Фото історій (daria/, illia/, larysa/, olena/, dmytro/)
+│       └── stories/           # Фото і відео історій (daria/, illia/, larysa/, olena/, dmytro/)
 └── views/
     ├── partials/
     │   ├── header.ejs         # <head> і відкриття сторінки
@@ -111,7 +111,7 @@ SVG-карта України лежить у `views/partials/map-regions.ejs`.
 ## Сторінки історій
 
 - `/articles/article-1` — історія Дарії: лонгрід, портрет, цитати та карусель
-  фото/відео всередині тексту. Медіа — `public/images/stories/daria/`.
+  фото/відео в кінці статті. Медіа — `public/images/stories/daria/`.
 - `/articles/article-2` — історія Іллі: лонгрід, портрет, цитати та карусель
   фото в кінці статті. Медіа — `public/images/stories/illia/`.
 - `/articles/article-3` — історія Лариси: лонгрід, портрет, цитати та карусель
@@ -121,16 +121,15 @@ SVG-карта України лежить у `views/partials/map-regions.ejs`.
 - `/articles/article-5` — історія Дмитра: лонгрід, портрет-заглушка, підзаголовки
   й цитати (без каруселі). Медіа — `public/images/stories/dmytro/`.
 
-Логіка каруселі — `public/js/story.js`. Відео в першій історії позначені
-заглушками «Відео з’явиться незабаром». Щоб додати справжнє відео, замініть
-вміст слайда з класом `carousel-media--video` на `<video>` або вставку з
-відеосервісу.
+Логіка каруселі — `public/js/story.js`. Перша історія містить три відео
+(`public/images/stories/daria/*.mp4`) з постерами `poster-*.jpg`; карусель
+розташована в кінці статті.
 
 ## Зображення
 
 Усі зображення зберігаються окремо в `public/images/` і підключаються за шляхом
 (без base64 у HTML). Hero — це `hero.svg`, фото людей — `public/images/people/`,
-фото для «Про проєкт» — `public/images/about/`, фото історій — `public/images/stories/daria/`, `illia/`, `larysa/`, `olena/` та `dmytro/`.
+фото для «Про проєкт» — `public/images/about/`, фото історій — `public/images/stories/daria/`, `illia/`, `larysa/`, `olena/` та `dmytro/`. Відео першої історії — у `public/images/stories/daria/` (`*.mp4` + постери `poster-*.jpg`).
 
 ## Деплой
 
